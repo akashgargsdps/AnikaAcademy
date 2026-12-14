@@ -6,14 +6,19 @@
 
 *An animated React landing experience paired with an Express + Nodemailer inquiry backend for student outreach and course discovery.*
 
+🚀 **Deployed Live:** [anikaacademy.netlify.app](https://anikaacademy.netlify.app/)
+
 <p>
+  <a href="https://anikaacademy.netlify.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-anikaacademy.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Site on Netlify" />
+  </a>
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/Framer_Motion-12-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
   <img src="https://img.shields.io/badge/Express-4.21-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/Nodemailer-SMTP-22B573?style=for-the-badge" alt="Nodemailer" />
 </p>
 
-[Architecture](#-architecture) • [Courses & Sections](#-courses--sections) • [Project Structure](#-project-structure) • [Setup](#-local-setup)
+[Live Site](https://anikaacademy.netlify.app/) • [Architecture](#-architecture) • [Courses & Sections](#-courses--sections) • [Project Structure](#-project-structure) • [Setup](#-local-setup)
 
 </div>
 
@@ -33,6 +38,7 @@ flowchart LR
 
 ## 📚 Courses & Sections
 
+- **Deployed on Netlify:** Live at [https://anikaacademy.netlify.app/](https://anikaacademy.netlify.app/).
 - **Hero & Navigation (`Navbar.js`, `Hero.js`):** Smooth-scrolling section navigation (`react-scroll`) and animated hero call-to-action.
 - **About & Testimonials (`About.js`, `Testimonials.js`):** Academy overview and student/parent feedback.
 - **Featured Course Tracks (`Courses.js`):**
@@ -80,5 +86,5 @@ Open [http://localhost:3000](http://localhost:3000) in your browser while the ba
 ---
 
 <div align="center">
-<sub>Anika Academy • React & Express</sub>
+<sub>Live at <a href="https://anikaacademy.netlify.app/">anikaacademy.netlify.app</a> • Anika Academy • React & Express</sub>
 </div>
